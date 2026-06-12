@@ -10,7 +10,7 @@ public abstract class Product implements Searchable {
     private final String name;
     private final UUID id;
 
-    public Product( UUID id, String name) {
+    public Product(UUID id, String name) {
         if (name == null || name.isBlank()) {
             throw new IllegalArgumentException("Отсутствует именование продукта.");
         }

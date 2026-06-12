@@ -22,7 +22,15 @@ public final class SearchResult {
     }
 
 
-    public String getId() { return id; }
-    public String getName() { return name; }
-    public String getContentType() { return contentType; }
+    public String getId() {
+        return id;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public String getContentType() {
+        return contentType;
+    }
 }

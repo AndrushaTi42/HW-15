@@ -22,12 +22,12 @@ public class ShopController {
     }
 
     @GetMapping("/products")
-    public Collection<Product> getAllProducts(){
+    public Collection<Product> getAllProducts() {
         return storageService.getAllProducts();
     }
 
     @GetMapping("/articles")
-    public Collection<Article> getAllArticles(){
+    public Collection<Article> getAllArticles() {
         return storageService.getAllArticles();
     }
 

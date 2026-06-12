@@ -34,6 +34,7 @@ public class StorageService {
     public Collection<Article> getAllArticles() {
         return articles.values();
     }
+
     /**
      * Приватный метод для заполнения хранилища тестовыми данными
      */
