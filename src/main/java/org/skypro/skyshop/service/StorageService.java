@@ -81,4 +81,17 @@ public class StorageService {
         all.addAll(this.articles.values()); // Добавляем все статьи
         return all;
     }
+
+    /**
+     * получает продукт по
+     * id
+     * и возвращает
+     * Optional<Product>
+     *
+     * @param id
+     * @return
+     */
+    public Optional<Product> getProductById(UUID id) {
+        return Optional.ofNullable(products.get(id));
+    }
 }
