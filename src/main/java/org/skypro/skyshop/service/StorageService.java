@@ -34,6 +34,7 @@ public class StorageService {
     public Collection<Article> getAllArticles() {
         return articles.values();
     }
+
     /**
      * Приватный метод для заполнения хранилища тестовыми данными
      */
@@ -79,5 +80,18 @@ public class StorageService {
         all.addAll(this.products.values()); // Добавляем все товары
         all.addAll(this.articles.values()); // Добавляем все статьи
         return all;
+    }
+
+    /**
+     * получает продукт по
+     * id
+     * и возвращает
+     * Optional<Product>
+     *
+     * @param id
+     * @return
+     */
+    public Optional<Product> getProductById(UUID id) {
+        return Optional.ofNullable(products.get(id));
     }
 }
