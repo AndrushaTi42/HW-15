@@ -6,7 +6,7 @@ public class SimpleProduct extends Product {
     private final int price;
 
     public SimpleProduct(UUID id, String name, int price) {
-        super(id,name);
+        super(id, name);
         if (price <= 0) {
             throw new IllegalArgumentException("Некорректная цена.");
         }
